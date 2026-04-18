@@ -1,0 +1,5 @@
+WINDOW_WIDTH = 800
+WINDOW_HEIGHT = 600
+INITIAL_BALL_RADIUS = 15.0
+DELTA_SPEED = 5.3
+COLOURS = ("red", "green", "cyan", "yellow")
